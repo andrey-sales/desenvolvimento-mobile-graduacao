@@ -39,7 +39,7 @@ class ConvertTemperatureQuestionSix : AppCompatActivity() {
 
                 val result: String = valueCelsios.text.toString()
                 val negativeValue = isNegative.isChecked
-                val valueToShow = "${calc.checkNegativeValue(calc.convertToFahrenheit(result.toDouble()),negativeValue)}°F"
+                val valueToShow = "${calc.convertToFahrenheit(calc.checkNegativeValue(result.toDouble(),negativeValue))}°F"
 
                 resultText.text = valueToShow
             }

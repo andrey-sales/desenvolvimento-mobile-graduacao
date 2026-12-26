@@ -13,9 +13,6 @@ class CalculateYears {
     }
 
     fun checkYear(year:Int): Boolean {
-        return when(year) {
-            currentYear, lessYear -> true
-            else -> false
-        }
+        return year > currentYear || year < lessYear
     }
 }

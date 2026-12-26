@@ -4,6 +4,6 @@ class CalculateKilometers {
 
 
     fun calcKilometersForQuantity(kilometers:Double, quantity: Double): Double {
-        return quantity/kilometers;
+        return kilometers / quantity
     }
 }

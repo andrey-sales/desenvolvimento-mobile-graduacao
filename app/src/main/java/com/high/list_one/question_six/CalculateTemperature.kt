@@ -6,10 +6,10 @@ class CalculateTemperature {
         return (9*valueCelsios + 160)/5
     }
 
-    fun checkNegativeValue(result:Double,isNegative: Boolean):Double {
-        if(isNegative) {return -result }
+    fun checkNegativeValue(valueCelsios:Double,isNegative: Boolean):Double {
+        if(isNegative) {return -valueCelsios }
 
-        return result
+        return valueCelsios
     }
 
 }

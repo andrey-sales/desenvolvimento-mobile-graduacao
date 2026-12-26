@@ -45,7 +45,7 @@ class CalculateMediaStudentQuestionFive : AppCompatActivity() {
                     Toast.makeText(this,invalidValue, Toast.LENGTH_LONG).show()
                 }
 
-                if(CalculateMediaResults().isValidValue(valueTwo)){
+                else if(CalculateMediaResults().isValidValue(valueTwo)){
                     Toast.makeText(this,invalidValue, Toast.LENGTH_LONG).show()
                 }
 
