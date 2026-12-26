@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/thumbnail.png" alt="Lista de Exercícios 1 - Desenvolvimento de Aplicativos Móveis" width="100%">
+</p>
+
 # Lista de Exercícios 1
 
 Aplicativo Android com sete exercícios da disciplina de Desenvolvimento de Aplicativos Móveis.
