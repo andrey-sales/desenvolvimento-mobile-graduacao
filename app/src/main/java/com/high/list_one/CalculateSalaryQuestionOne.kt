@@ -18,6 +18,7 @@ class CalculateSalaryQuestionOne : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityCalculateSalaryQuestionOneBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
 
         val currentSalary: EditText = binding.currentSalary

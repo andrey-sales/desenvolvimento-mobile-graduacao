@@ -3,6 +3,7 @@ package com.high.list_one
 import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import androidx.core.view.WindowCompat
 import com.high.list_one.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
@@ -13,6 +14,8 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
+        WindowCompat.getInsetsController(window, binding.root).isAppearanceLightStatusBars = false
 
         binding.questionOne.setOnClickListener{
             val intent = Intent(this,CalculateSalaryQuestionOne::class.java)

@@ -13,13 +13,7 @@
         android:theme="@style/Theme.List_one"
         tools:targetApi="31">
         <activity
-            android:name=".login.LoginPage"
-            android:exported="false" />
-        <activity
             android:name=".CalculateMediaStudentQuestionFive"
-            android:exported="false" />
-        <activity
-            android:name=".MediaQuestionFive"
             android:exported="false" />
         <activity
             android:name=".CilinderCanQuestionSeven"
@@ -38,9 +32,6 @@
             android:exported="false" />
         <activity
             android:name=".CalculeCarGasQuestionFour"
-            android:exported="false" />
-        <activity
-            android:name=".temperature_question_six"
             android:exported="false" />
         <activity
             android:name=".MainActivity"

@@ -21,6 +21,7 @@ class CalculateAgeQuestionThree : AppCompatActivity() {
         binding = ActivityCalculateAgeQuestionThreeBinding.inflate(layoutInflater)
 
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val year: EditText = binding.yearText
 

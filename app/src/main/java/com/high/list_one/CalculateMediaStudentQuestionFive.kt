@@ -18,6 +18,7 @@ class CalculateMediaStudentQuestionFive : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityCalculateMediaStudentQuestionFiveBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val resultOne: EditText = binding.resultOne
         val resultTwo: EditText = binding.resultTwo

@@ -19,6 +19,7 @@ class CilinderCanQuestionSeven : AppCompatActivity() {
         binding = ActivityCilinderCanQuestionSevenBinding.inflate(layoutInflater)
 
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val thunder: EditText = binding.thunder
         val height: EditText = binding.heigthText

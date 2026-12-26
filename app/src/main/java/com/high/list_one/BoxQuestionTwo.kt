@@ -20,6 +20,7 @@ class BoxQuestionTwo : AppCompatActivity() {
         binding = ActivityBoxQuestionTwoBinding.inflate(layoutInflater)
 
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val width: EditText = binding.widthText
         val wide: EditText = binding.wideText

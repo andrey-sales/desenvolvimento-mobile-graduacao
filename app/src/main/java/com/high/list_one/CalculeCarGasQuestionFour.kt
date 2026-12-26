@@ -17,6 +17,7 @@ class CalculeCarGasQuestionFour : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityCalculeCarGasQuestionFourBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val kilometers: EditText = binding.kilometer
         val quantity: EditText = binding.quantity

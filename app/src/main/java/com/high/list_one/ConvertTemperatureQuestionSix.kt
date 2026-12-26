@@ -19,6 +19,7 @@ class ConvertTemperatureQuestionSix : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityConvertTemperatureQuestionSixBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.applySystemBarInsets()
 
         val convertButton: Button = binding.calcButton
         val valueCelsios: EditText = binding.editTextNumber
