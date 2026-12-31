@@ -24,6 +24,12 @@ do raio da base e da altura.</string>
     <string name="thunder_text">Informe o raio</string>
     <string name="height_text">Informe a altura</string>
 
+    <string name="question_8">Questão 8</string>
+    <string name="description_title_txt_question_eight">Calcular o IMC de uma pessoa a partir do peso e da altura, apresentando a sua
+classificação.</string>
+    <string name="weight_text">Informe o peso em kg</string>
+    <string name="height_meters_text">Informe a altura em metros (ex.: 1.75)</string>
+
     <string name="question_6">Questão 6</string>
 
     <string name="description_title_txt">Ler uma temperatura em graus Celsius e apresentá-la convertida em graus Fahrenheit.</string>

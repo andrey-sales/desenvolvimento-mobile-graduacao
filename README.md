@@ -4,7 +4,7 @@
 
 # Lista de Exercícios 1
 
-Aplicativo Android com sete exercícios da disciplina de Desenvolvimento de Aplicativos Móveis.
+Aplicativo Android com oito exercícios da disciplina de Desenvolvimento de Aplicativos Móveis.
 
 <p>
   <img src="docs/inicio.png" alt="Tela inicial com a lista de questões" width="200">
@@ -22,6 +22,7 @@ Aplicativo Android com sete exercícios da disciplina de Desenvolvimento de Apli
 5. Média final de um aluno
 6. Conversão de Celsius para Fahrenheit
 7. Volume de uma lata cilíndrica
+8. Cálculo de IMC com classificação
 
 ## Tecnologias
 

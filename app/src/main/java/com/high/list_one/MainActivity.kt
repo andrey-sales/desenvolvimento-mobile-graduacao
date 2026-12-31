@@ -51,5 +51,10 @@ class MainActivity : AppCompatActivity() {
             val intent = Intent(this, CilinderCanQuestionSeven::class.java)
             startActivity(intent)
         }
+
+        binding.questionEight.setOnClickListener{
+            val intent = Intent(this, CalculateBmiQuestionEight::class.java)
+            startActivity(intent)
+        }
     }
 }
