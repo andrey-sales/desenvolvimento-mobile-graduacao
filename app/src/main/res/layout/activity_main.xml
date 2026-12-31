@@ -77,4 +77,10 @@
         android:layout_height="wrap_content"
         android:backgroundTint="@color/black"
         android:text="@string/question_7" />
+    <Button
+        android:id="@+id/question_eight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/black"
+        android:text="@string/question_8" />
 </LinearLayout>

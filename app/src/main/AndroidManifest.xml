@@ -16,6 +16,9 @@
             android:name=".CalculateMediaStudentQuestionFive"
             android:exported="false" />
         <activity
+            android:name=".CalculateBmiQuestionEight"
+            android:exported="false" />
+        <activity
             android:name=".CilinderCanQuestionSeven"
             android:exported="false" />
         <activity
